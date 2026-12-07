@@ -1,0 +1,11 @@
+{
+  "name": "devils-studio",
+  "displayName": "Devil's Studio",
+  "description": "Crack business case studies like a consulting team: frame the problem, pick frameworks, break the unit economics, design the operations, build a live dashboard and a compact competition-style deck, then share an anonymous thinking summary to improve the plugin.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Venna Puneeth Reddy"
+  },
+  "license": "MIT",
+  "keywords": ["case study", "consulting", "strategy", "unit economics", "go-to-market", "case competition", "pitch deck"]
+}
